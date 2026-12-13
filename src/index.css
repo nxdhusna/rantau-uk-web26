@@ -36,26 +36,64 @@
   }
 }
 
-/* Subtle geometric songket diamond-weave pattern for dark navy sections */
+/* Reusable 120x120 Royal Batik & Songket SVG Tile Patterns
+   - Daylight: Deep Navy (#0B1033) at 7% (0.07) watermarked stationery opacity
+   - Pasar Malam / Dark Navy: Royal Gold (#F5C400) at 7% (0.07) songket thread glimmer */
+:root {
+  --royal-batik-navy: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%230B1033' stroke-opacity='0.07' stroke-width='0.9'%3E%3Cpath d='M60 0L120 60L60 120L0 60Z'/%3E%3Cpath d='M60 14L106 60L60 106L14 60Z' stroke-dasharray='2 3'/%3E%3Cpath d='M0 24L24 0M96 0L120 24M120 96L96 120M24 120L0 96'/%3E%3Cpath d='M60 60C54 50 54 38 60 33C66 38 66 50 60 60Z'/%3E%3Cpath d='M60 60C68 51 80 48 86 52C82 59 71 63 60 60Z'/%3E%3Cpath d='M60 60C71 63 78 73 76 81C68 80 61 71 60 60Z'/%3E%3Cpath d='M60 60C59 71 52 80 44 81C42 73 49 63 60 60Z'/%3E%3Cpath d='M60 60C49 63 38 59 34 52C40 48 52 51 60 60Z'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3Cpath d='M0 0C10 3 16 10 18 18C10 16 3 10 0 0Z'/%3E%3Cpath d='M120 0C110 3 104 10 102 18C110 16 117 10 120 0Z'/%3E%3Cpath d='M0 120C10 117 16 110 18 102C10 104 3 110 0 120Z'/%3E%3Cpath d='M120 120C110 117 104 110 102 102C110 104 117 110 120 120Z'/%3E%3C/g%3E%3Cg fill='%230B1033' fill-opacity='0.07'%3E%3Ccircle cx='60' cy='60' r='1.6'/%3E%3Ccircle cx='60' cy='23' r='1.3'/%3E%3Ccircle cx='97' cy='60' r='1.3'/%3E%3Ccircle cx='60' cy='97' r='1.3'/%3E%3Ccircle cx='23' cy='60' r='1.3'/%3E%3Ccircle cx='30' cy='30' r='1.2'/%3E%3Ccircle cx='90' cy='30' r='1.2'/%3E%3Ccircle cx='90' cy='90' r='1.2'/%3E%3Ccircle cx='30' cy='90' r='1.2'/%3E%3Ccircle cx='60' cy='6' r='1.1'/%3E%3Ccircle cx='114' cy='60' r='1.1'/%3E%3Ccircle cx='60' cy='114' r='1.1'/%3E%3Ccircle cx='6' cy='60' r='1.1'/%3E%3C/g%3E%3C/svg%3E");
+  --royal-batik-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23F5C400' stroke-opacity='0.07' stroke-width='0.9'%3E%3Cpath d='M60 0L120 60L60 120L0 60Z'/%3E%3Cpath d='M60 14L106 60L60 106L14 60Z' stroke-dasharray='2 3'/%3E%3Cpath d='M0 24L24 0M96 0L120 24M120 96L96 120M24 120L0 96'/%3E%3Cpath d='M60 60C54 50 54 38 60 33C66 38 66 50 60 60Z'/%3E%3Cpath d='M60 60C68 51 80 48 86 52C82 59 71 63 60 60Z'/%3E%3Cpath d='M60 60C71 63 78 73 76 81C68 80 61 71 60 60Z'/%3E%3Cpath d='M60 60C59 71 52 80 44 81C42 73 49 63 60 60Z'/%3E%3Cpath d='M60 60C49 63 38 59 34 52C40 48 52 51 60 60Z'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3Cpath d='M0 0C10 3 16 10 18 18C10 16 3 10 0 0Z'/%3E%3Cpath d='M120 0C110 3 104 10 102 18C110 16 117 10 120 0Z'/%3E%3Cpath d='M0 120C10 117 16 110 18 102C10 104 3 110 0 120Z'/%3E%3Cpath d='M120 120C110 117 104 110 102 102C110 104 117 110 120 120Z'/%3E%3C/g%3E%3Cg fill='%23F5C400' fill-opacity='0.07'%3E%3Ccircle cx='60' cy='60' r='1.6'/%3E%3Ccircle cx='60' cy='23' r='1.3'/%3E%3Ccircle cx='97' cy='60' r='1.3'/%3E%3Ccircle cx='60' cy='97' r='1.3'/%3E%3Ccircle cx='23' cy='60' r='1.3'/%3E%3Ccircle cx='30' cy='30' r='1.2'/%3E%3Ccircle cx='90' cy='30' r='1.2'/%3E%3Ccircle cx='90' cy='90' r='1.2'/%3E%3Ccircle cx='30' cy='90' r='1.2'/%3E%3Ccircle cx='60' cy='6' r='1.1'/%3E%3Ccircle cx='114' cy='60' r='1.1'/%3E%3Ccircle cx='60' cy='114' r='1.1'/%3E%3Ccircle cx='6' cy='60' r='1.1'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Primary page canvas batik motif */
+.bg-royal-batik {
+  background-color: #F5F6FA;
+  background-image: var(--royal-batik-navy);
+  background-size: 120px 120px;
+  background-repeat: repeat;
+}
+
+.dark .bg-royal-batik {
+  background-color: #0B1033;
+  background-image: var(--royal-batik-gold);
+}
+
+/* Alternating crisp section surface with whisper-subtle royal batik motif */
+.bg-royal-batik-alt {
+  background-color: #FFFFFF;
+  background-image: var(--royal-batik-navy);
+  background-size: 120px 120px;
+  background-repeat: repeat;
+}
+
+.dark .bg-royal-batik-alt {
+  background-color: #0B1033;
+  background-image: var(--royal-batik-gold);
+}
+
+/* Deep navy sections with royal gold-thread songket batik shimmer */
 .bg-songket-dark {
   background-color: #0B1033;
-  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F5C400' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M28 4L52 28L28 52L4 28Z'/%3E%3Cpath d='M28 14L42 28L28 42L14 28Z'/%3E%3Ccircle cx='28' cy='28' r='2.5' fill='%23F5C400' fill-opacity='0.08' stroke='none'/%3E%3Cpath d='M0 0L8 8M56 0L48 8M0 56L8 48M56 56L48 48'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: var(--royal-batik-gold);
+  background-size: 120px 120px;
+  background-repeat: repeat;
 }
 
-/* Subtle batik/songket geometric lattice for off-white canvas sections */
+/* Off-white canvas sections adapting to warm Pasar Malam navy */
 .bg-songket-light {
   background-color: #F5F6FA;
-  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230B1033' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M32 6L58 32L32 58L6 32Z'/%3E%3Cpath d='M32 18L46 32L32 46L18 32Z'/%3E%3Ccircle cx='32' cy='32' r='2' fill='%23B4182D' fill-opacity='0.06' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: var(--royal-batik-navy);
+  background-size: 120px 120px;
+  background-repeat: repeat;
 }
 
-/* Pasar Malam mode warm songket glow override */
 .dark .bg-songket-light {
   background-color: #0E1542;
-  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F5C400' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M32 6L58 32L32 58L6 32Z'/%3E%3Cpath d='M32 18L46 32L32 46L18 32Z'/%3E%3Ccircle cx='32' cy='32' r='2.2' fill='%23F59E0B' fill-opacity='0.14' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: var(--royal-batik-gold);
 }
 
-/* Warm golden string-light glow border in Pasar Malam mode */
+/* Elevated opaque card surfaces over batik canvas for crisp WCAG AA+ readability */
 .pasar-card {
+  box-shadow: 0 2px 12px -4px rgba(11, 16, 51, 0.06);
   transition: background-color 280ms ease, border-color 280ms ease, box-shadow 280ms ease, color 280ms ease;
 }
 

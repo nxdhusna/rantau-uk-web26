@@ -49,7 +49,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isPasarMalam }) => {
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="py-16 sm:py-24 bg-[#F5F6FA] dark:bg-[#0E1542] transition-colors duration-300"
+      className="py-16 sm:py-24 bg-songket-light transition-colors duration-300"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Intro & Name Meaning */}

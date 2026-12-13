@@ -45,7 +45,7 @@ export const CommunityFooterSection: React.FC<CommunityFooterProps> = ({
       <section
         id="join"
         aria-labelledby="community-heading"
-        className="py-16 sm:py-24 bg-[#F5F6FA] dark:bg-[#0E1542] transition-colors duration-300"
+        className="py-16 sm:py-24 bg-songket-light transition-colors duration-300"
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
           {/* Community Voices (2 Testimonials) */}
@@ -140,7 +140,7 @@ export const CommunityFooterSection: React.FC<CommunityFooterProps> = ({
       </section>
 
       {/* Contact & Semantic Footer */}
-      <footer className="bg-[#0B1033] text-[#F5F6FA] border-t border-white/10 dark:border-[#F5C400]/30">
+      <footer className="bg-songket-dark text-[#F5F6FA] border-t border-white/10 dark:border-[#F5C400]/30">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 space-y-12">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             {/* Brand & Demo Label */}
