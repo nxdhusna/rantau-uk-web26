@@ -171,6 +171,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isPasarMalam }) => {
                       tabIndex={isActive ? 0 : -1}
                       aria-selected={isActive}
                       aria-controls="chapter-tabpanel"
+                      aria-label={`View ${chapter} regional chapter details`}
                       onClick={() => setActiveChapter(chapter)}
                       onKeyDown={handleKeyDown}
                       className={`min-h-[44px] sm:min-h-0 px-3.5 sm:px-4 py-2.5 rounded-lg text-sm font-medium transition-all cursor-pointer max-w-full ${

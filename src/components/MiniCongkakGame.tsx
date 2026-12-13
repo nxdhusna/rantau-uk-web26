@@ -438,6 +438,11 @@ export const MiniCongkakGame: React.FC<MiniCongkakProps> = ({
               onClick={() => setShowHelp((prev) => !prev)}
               aria-expanded={showHelp}
               aria-controls="congkak-how-to-play"
+              aria-label={
+                showHelp
+                  ? "Hide Mini Congkak instructions"
+                  : "Show Mini Congkak instructions"
+              }
               className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[40px] px-3.5 py-2 rounded-lg bg-[#0B1033] text-[#F5F6FA] border border-white/20 hover:border-[#F5C400]/60 hover:text-[#F5C400] text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
             >
               <HelpCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -494,6 +499,7 @@ export const MiniCongkakGame: React.FC<MiniCongkakProps> = ({
           <button
             type="button"
             onClick={handleReset}
+            aria-label="Reset Mini Congkak board to start a new game"
             className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[40px] px-3.5 py-2 rounded-lg bg-[#F5C400] text-[#0B1033] hover:bg-[#ffd226] text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
           >
             <RotateCcw className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -572,6 +578,7 @@ export const MiniCongkakGame: React.FC<MiniCongkakProps> = ({
           <button
             type="button"
             onClick={handleReset}
+            aria-label="Play another round of Mini Congkak"
             className="min-h-[44px] px-5 py-2.5 rounded-lg bg-[#0B1033] text-[#F5F6FA] text-sm font-semibold hover:bg-[#151C4D] transition-colors cursor-pointer shrink-0"
           >
             Play another round
@@ -872,6 +879,7 @@ export const MiniCongkakGame: React.FC<MiniCongkakProps> = ({
               type="button"
               disabled={!isPlayable}
               onClick={() => handlePlayerPitClick(pitIdx)}
+              aria-label={`Sow ${count} guli marbles from your pit ${pitIdx + 1}`}
               className={`min-h-[44px] py-2 px-1.5 rounded-lg text-xs font-semibold tabular-nums transition-all duration-150 flex flex-col items-center justify-center ${
                 isPlayable
                   ? "bg-[#0B1033] text-[#F5C400] border border-[#F5C400]/50 hover:bg-[#F5C400] hover:text-[#0B1033] cursor-pointer"

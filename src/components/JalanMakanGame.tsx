@@ -572,6 +572,7 @@ export const JalanMakanGame: React.FC = () => {
           <button
             type="button"
             onClick={startRound}
+            aria-label="Start 20-second Teka-Teki Makan guessing game"
             className="inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 rounded-lg bg-[#F5C400] text-[#0B1033] text-sm sm:text-base font-semibold hover:bg-[#ffd226] active:scale-[0.98] transition-all cursor-pointer"
           >
             <Play className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -653,6 +654,7 @@ export const JalanMakanGame: React.FC = () => {
                   key={dish.id}
                   type="button"
                   onClick={() => handleDishSelect(dish.id)}
+                  aria-label={`Guess ${dish.name} — ${dish.subtitle}`}
                   className={`min-h-[108px] p-3.5 rounded-xl bg-[#0B1033] border hover:border-[#F5C400] hover:bg-[#1C2566] active:scale-[0.98] transition-all duration-150 flex flex-col items-center justify-center gap-2 text-center cursor-pointer ${
                     isMatched
                       ? "border-[#1A6B3D] bg-[#1A6B3D]/25 scale-[1.02]"
@@ -701,6 +703,7 @@ export const JalanMakanGame: React.FC = () => {
             <button
               type="button"
               onClick={startRound}
+              aria-label="Play Teka-Teki Makan again"
               className="inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-2.5 rounded-lg bg-[#0B1033] text-[#F5F6FA] text-sm font-semibold hover:bg-[#151C4D] transition-colors cursor-pointer"
             >
               <RotateCcw className="w-4 h-4 shrink-0" aria-hidden="true" />

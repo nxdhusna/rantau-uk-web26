@@ -115,6 +115,7 @@ export const CommunityFooterSection: React.FC<CommunityFooterProps> = ({
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ duration: 0.3, delay: idx * 0.05 }}
                   onClick={() => onOpenModal(getModalForCard(card.title))}
+                  aria-label={`${card.title} — open form`}
                   className="pasar-card group text-left bg-white dark:bg-[#131A4A] rounded-xl border border-[#0B1033]/12 dark:border-[#F5C400]/30 p-6 flex flex-col justify-between gap-6 hover:border-[#0B1033] dark:hover:border-[#F5C400] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
                 >
                   <div className="space-y-2.5">

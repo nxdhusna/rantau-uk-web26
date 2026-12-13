@@ -394,9 +394,9 @@ export const ActionModal: React.FC<ActionModalProps> = ({
             type="button"
             onClick={onClose}
             className="w-10 h-10 rounded-lg text-[#C8CFE3] hover:text-[#F5C400] hover:bg-white/10 inline-flex items-center justify-center transition-colors cursor-pointer shrink-0"
-            aria-label="Close modal"
+            aria-label={`Close ${meta.title} dialog`}
           >
-            <X className="w-5 h-5" />
+            <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 
@@ -421,6 +421,7 @@ export const ActionModal: React.FC<ActionModalProps> = ({
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
+                    aria-label="Edit Festival Rantau boarding pass details"
                     className="min-h-[44px] px-4 py-2.5 rounded-lg border border-[#0B1033]/20 dark:border-[#F5C400]/35 text-sm font-semibold text-[#0B1033] dark:text-[#F5F6FA] hover:bg-[#F5F6FA] dark:hover:bg-white/10 transition-colors cursor-pointer"
                   >
                     Edit pass details
@@ -428,6 +429,7 @@ export const ActionModal: React.FC<ActionModalProps> = ({
                   <button
                     type="button"
                     onClick={onClose}
+                    aria-label="Close boarding pass confirmation"
                     className="min-h-[44px] px-6 py-2.5 rounded-lg bg-[#0B1033] dark:bg-[#F5C400] text-[#F5F6FA] dark:text-[#0B1033] text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer"
                   >
                     Done
@@ -451,6 +453,7 @@ export const ActionModal: React.FC<ActionModalProps> = ({
                   <button
                     type="button"
                     onClick={onClose}
+                    aria-label="Close confirmation and return to Rantau UK"
                     className="min-h-[44px] px-6 py-2.5 rounded-lg bg-[#0B1033] dark:bg-[#F5C400] text-[#F5F6FA] dark:text-[#0B1033] text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer"
                   >
                     Back to Rantau UK
@@ -636,12 +639,14 @@ export const ActionModal: React.FC<ActionModalProps> = ({
                 <button
                   type="button"
                   onClick={onClose}
+                  aria-label="Cancel and close dialog"
                   className="min-h-[44px] px-4 py-2.5 rounded-lg text-sm font-semibold text-[#475069] dark:text-[#C8CFE3] hover:bg-[#F5F6FA] dark:hover:bg-white/10 transition-colors cursor-pointer"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
+                  aria-label={meta.ctaLabel}
                   className="min-h-[44px] px-6 py-2.5 rounded-lg bg-[#B4182D] text-white text-sm font-semibold hover:bg-[#961224] transition-colors cursor-pointer"
                 >
                   {meta.ctaLabel}

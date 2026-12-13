@@ -84,6 +84,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <button
                 type="button"
                 onClick={() => onOpenModal("member")}
+                aria-label="Join Rantau UK membership form — it's free"
                 className="inline-flex items-center justify-center min-h-[46px] px-6 py-3.5 rounded-lg border border-white/30 bg-white/5 text-[#F5F6FA] text-sm sm:text-base font-semibold hover:bg-white/12 hover:border-[#F5C400]/60 transition-all cursor-pointer text-center"
               >
                 {about.hero_cta_secondary.label}

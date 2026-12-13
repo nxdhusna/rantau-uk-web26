@@ -67,6 +67,7 @@ export const HistorySection: React.FC = () => {
                 key={m.year}
                 type="button"
                 aria-pressed={isSelected}
+                aria-label={`Jump to ${m.year} milestone: ${m.title}`}
                 onClick={() => handleYearJump(m.year)}
                 className={`min-h-[44px] sm:min-h-0 px-4 py-2 rounded-lg text-sm font-semibold tabular-nums transition-all duration-200 cursor-pointer whitespace-nowrap shrink-0 ${
                   isSelected

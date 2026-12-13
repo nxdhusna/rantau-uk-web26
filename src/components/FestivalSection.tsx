@@ -322,6 +322,7 @@ export const FestivalSection: React.FC<FestivalSectionProps> = ({
                     }
                   }}
                   aria-pressed={isSelected}
+                  aria-label={`Highlight ${hl.title} zone on the Riverside Fields map`}
                   className={`text-left rounded-xl p-5 space-y-3 border transition-all cursor-pointer flex flex-col justify-start ${
                     isSelected
                       ? "bg-[#1C2566] border-[#F5C400] ring-2 ring-[#F5C400]/40 shadow-[0_0_24px_-6px_rgba(245,196,0,0.45)]"
@@ -427,6 +428,7 @@ export const FestivalSection: React.FC<FestivalSectionProps> = ({
                     tabIndex={isSelected ? 0 : -1}
                     aria-selected={isSelected}
                     aria-controls="programme-tabpanel"
+                    aria-label={`Show ${tab.label} festival programme`}
                     onClick={() => setActiveDay(tab.id)}
                     onKeyDown={handleTabKeyDown}
                     className={`relative min-h-[44px] sm:min-h-0 px-2.5 sm:px-3.5 py-2 rounded-md text-xs sm:text-sm font-semibold transition-colors duration-200 cursor-pointer text-center sm:whitespace-nowrap ${
@@ -532,6 +534,7 @@ export const FestivalSection: React.FC<FestivalSectionProps> = ({
                   <button
                     type="button"
                     onClick={() => onOpenModal("tickets", ticket.type)}
+                    aria-label={`Reserve ${ticket.type} ticket pass (${ticket.price})`}
                     className={`w-full min-h-[44px] py-2.5 px-4 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
                       isEarlyBird
                         ? "bg-[#0B1033] text-[#F5F6FA] hover:bg-[#151C4D]"
@@ -554,6 +557,7 @@ export const FestivalSection: React.FC<FestivalSectionProps> = ({
                   key={cta.label}
                   type="button"
                   id={ctaId === "tickets" ? undefined : ctaId}
+                  aria-label={cta.label}
                   onClick={() => handleCtaAction(cta.label)}
                   className={`min-h-[46px] px-6 py-3.5 rounded-lg text-sm sm:text-base font-semibold transition-all cursor-pointer text-center ${
                     idx === 0
